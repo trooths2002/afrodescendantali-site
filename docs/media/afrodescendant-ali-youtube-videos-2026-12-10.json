@@ -1,0 +1,63 @@
+{
+  "executionId": "EXE-20261210-PM009-BW26-VIDEOS-001",
+  "status": "PROTECTED PREVIEW",
+  "channel": {
+    "name": "Afrodescendant Ali",
+    "url": "https://www.youtube.com/@afrodescendantali",
+    "channelId": "UC0suf7V1UMgJ7EoPmV9LCmQ"
+  },
+  "verifiedOn": "2026-12-10",
+  "selectionMethod": "Public channel and video pages checked through the source-access workflow; the /videos route was not treated as authoritative when it returned an access error.",
+  "interactionState": "Source-linked cards only. No embedded player, YouTube API, feed, or external like action is activated.",
+  "thumbnailRightsState": "HOLD — thumbnails are served from the linked YouTube video pages; reuse and platform terms require confirmation before production publication.",
+  "videos": [
+    {
+      "videoId": "dg9isRqaFOI",
+      "title": "Congo–Rwanda Peace Deal: One Year Later, Can Families Go Home? | Peace on Paper",
+      "url": "https://www.youtube.com/watch?v=dg9isRqaFOI",
+      "published": "2026-12-05",
+      "duration": "4:25",
+      "thumbnail": "https://i.ytimg.com/vi/dg9isRqaFOI/maxresdefault.jpg"
+    },
+    {
+      "videoId": "NtupFqFgAlQ",
+      "title": "Mississippi Supreme Court Redistricting: What’s at Stake for Black Voters?",
+      "url": "https://www.youtube.com/watch?v=NtupFqFgAlQ",
+      "published": "2026-12-05",
+      "duration": "8:03",
+      "thumbnail": "https://i.ytimg.com/vi/NtupFqFgAlQ/maxresdefault.jpg"
+    },
+    {
+      "videoId": "LncKtFUKlqc",
+      "title": "Oyo Summit 2026: Can African Diplomacy Bring Peace to the Great Lakes?",
+      "url": "https://www.youtube.com/watch?v=LncKtFUKlqc",
+      "published": "2026-11-24",
+      "duration": "12:41",
+      "thumbnail": "https://i.ytimg.com/vi/LncKtFUKlqc/maxresdefault.jpg"
+    },
+    {
+      "videoId": "M7uRjpJA1rk",
+      "title": "The Story of the Honorable Silis Muhammad | Founder’s Day Documentary",
+      "url": "https://www.youtube.com/watch?v=M7uRjpJA1rk",
+      "published": "2026-10-26",
+      "duration": "50:08",
+      "thumbnail": "https://i.ytimg.com/vi/M7uRjpJA1rk/maxresdefault.jpg"
+    },
+    {
+      "videoId": "K-a3U0Z323c",
+      "title": "Afro-Venezuelan voices are part of the history, culture, identity, future of the African diaspora.",
+      "url": "https://www.youtube.com/watch?v=K-a3U0Z323c",
+      "published": "2026-10-18",
+      "duration": "3:09",
+      "thumbnail": "https://i.ytimg.com/vi/K-a3U0Z323c/maxresdefault.jpg"
+    },
+    {
+      "videoId": "QkdKNm61Pfw",
+      "title": "THE FIRST REPAIR: RESTORING THE RIGHT OF RETURN",
+      "url": "https://www.youtube.com/watch?v=QkdKNm61Pfw",
+      "published": "2026-10-15",
+      "duration": "3:33",
+      "thumbnail": "https://i.ytimg.com/vi/QkdKNm61Pfw/maxresdefault.jpg"
+    }
+  ]
+}
