@@ -1,13 +1,13 @@
 {
   "executionId": "EXE-20261210-PM009-BW26-HOME-PAST3D-001",
   "project": "PM-009 — AfrodescendantAli.com — Website News Refresh",
-  "status": "PROTECTED_PREVIEW_ONLY",
+  "status": "PRODUCTION_RELEASED_WITH_REVIEW_HOLDS",
   "selectionWindow": {
     "from": "2026-12-08",
     "to": "2026-12-10",
     "timezone": "Africa/Nairobi"
   },
-  "branch": "preview/exe-20261210-pm009-bw26-home-past3d",
+  "branch": "main",
   "baseCommit": "d388760f05937b1134d424a4f4acd7de65ac5fb2",
   "selectedCandidateIds": [
     "BW26-034",
@@ -35,10 +35,10 @@
     "public/rss.xml",
     "public/sitemap.xml"
   ],
-  "indexability": "NOINDEX_NOFOLLOW_NOARCHIVE",
-  "cachePolicy": "NO_STORE",
+  "indexability": "INDEX_FOLLOW",
+  "cachePolicy": "DEFAULT",
   "rightsState": "HOLD — source images verified, reuse/credit not cleared",
-  "publicationState": "NOT PUBLISHED",
+  "publicationState": "PUBLISHED_WITH_REVIEW_HOLDS",
   "items": [
     {
       "candidateId": "BW26-034",
@@ -112,5 +112,13 @@
       "unknowns": "Image rights and final release-rollout details UNKNOWN.",
       "method": "Attribute event report; rights hold on Getty/Paramount image."
     }
-  ]
+  ],
+  "previewBranch": "preview/exe-20261210-pm009-bw26-home-past3d",
+  "productionCommits": [
+    "04c11129178540c52775cb09678d076c036b2ea1",
+    "af5da2e3ec4f688b1adb1a6de6cfc374cf8f5190",
+    "7969dd14b12a5dfc6f9dd1c523f6f8afd68654aa"
+  ],
+  "productionUrl": "https://www.afrodescendantali.com/",
+  "latestDeployment": "https://0daadd48.afrodescendantali-site.pages.dev/"
 }
