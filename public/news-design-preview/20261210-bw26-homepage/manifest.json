@@ -1,0 +1,116 @@
+{
+  "executionId": "EXE-20261210-PM009-BW26-HOME-PAST3D-001",
+  "project": "PM-009 — AfrodescendantAli.com — Website News Refresh",
+  "status": "PROTECTED_PREVIEW_ONLY",
+  "selectionWindow": {
+    "from": "2026-12-08",
+    "to": "2026-12-10",
+    "timezone": "Africa/Nairobi"
+  },
+  "branch": "preview/exe-20261210-pm009-bw26-home-past3d",
+  "baseCommit": "d388760f05937b1134d424a4f4acd7de65ac5fb2",
+  "selectedCandidateIds": [
+    "BW26-034",
+    "BW26-035",
+    "BW26-036",
+    "BW26-037",
+    "BW26-038",
+    "BW26-039"
+  ],
+  "assetIds": [
+    "AST-20261210-PM009-BW-HOME-ART-001",
+    "AST-20261210-PM009-BW-HOME-ART-002",
+    "AST-20261210-PM009-BW-HOME-ART-003",
+    "AST-20261210-PM009-BW-HOME-ART-004",
+    "AST-20261210-PM009-BW-HOME-ART-005",
+    "AST-20261210-PM009-BW-HOME-ART-006"
+  ],
+  "filesChanged": [
+    "public/index.html",
+    "public/_headers",
+    "public/news-design-preview/20261210-bw26-homepage/manifest.json"
+  ],
+  "productionFilesExpectedUnchanged": [
+    "data/signal-production-feed.json",
+    "public/rss.xml",
+    "public/sitemap.xml"
+  ],
+  "indexability": "NOINDEX_NOFOLLOW_NOARCHIVE",
+  "cachePolicy": "NO_STORE",
+  "rightsState": "HOLD — source images verified, reuse/credit not cleared",
+  "publicationState": "NOT PUBLISHED",
+  "items": [
+    {
+      "candidateId": "BW26-034",
+      "assetId": "AST-20261210-PM009-BW-HOME-ART-001",
+      "title": "South Africa pledges to bring cultural heritage home",
+      "articleUrl": "https://www.artnews.com/art-news/news/south-africaa-president-cyril-ramaphosa-pledges-repatriate-artifacts-colonial-past-1234809960/",
+      "imageUrl": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2308287425.jpg?w=1024",
+      "imageSourceVerified": true,
+      "rightsState": "HOLD",
+      "knowns": "Pledge and collections review reported; Zimbabwe artifact return cited.",
+      "unknowns": "Inventory, timetable and implementation mechanism UNKNOWN.",
+      "method": "Attributed ArtNews report cross-checked with Presidency newsletter."
+    },
+    {
+      "candidateId": "BW26-035",
+      "assetId": "AST-20261210-PM009-BW-HOME-ART-002",
+      "title": "Accra–Kingston festival puts trade and cultural ties on one agenda",
+      "articleUrl": "https://thebftonline.com/article/accra-kingston-homecoming-festival-promotes-trade-investment-cultural-ties",
+      "imageUrl": "https://thebftonline.com/og/article/accra-kingston-homecoming-festival-promotes-trade-investment-cultural-ties.jpg?v=71879-vmhjm9",
+      "imageSourceVerified": true,
+      "rightsState": "HOLD",
+      "knowns": "B&FT reports Dec. 4 opening and business summit.",
+      "unknowns": "Independent primary event record and outcomes UNKNOWN.",
+      "method": "Attributed dated report; do not turn aims into outcomes."
+    },
+    {
+      "candidateId": "BW26-036",
+      "assetId": "AST-20261210-PM009-BW-HOME-ART-003",
+      "title": "Jamaica takes food, music and products to Washington",
+      "articleUrl": "https://www.caribbeannationalweekly.com/posts/jamaica-a-big-hit-at-washingtons-winternational-showcase",
+      "imageUrl": "https://mspuvrxvxla8izul.public.blob.vercel-storage.com/Photo%202-1-1200x630.png",
+      "imageSourceVerified": true,
+      "rightsState": "HOLD",
+      "knowns": "Article reports Dec. 8 embassy showcase.",
+      "unknowns": "Independent record and measurable outcomes UNKNOWN.",
+      "method": "Attribute report; separate showcase activity from outcomes."
+    },
+    {
+      "candidateId": "BW26-037",
+      "assetId": "AST-20261210-PM009-BW-HOME-ART-004",
+      "title": "New Orleans announces ONYX Festival for July 4 weekend 2027",
+      "articleUrl": "https://abcnews.com/US/wireStory/new-orleans-announces-new-event-replacing-essence-music-138800784",
+      "imageUrl": "https://i.abcnewsfe.com/a/91e45139-75d6-4d31-ab24-86644c87a832/wirestory_1fa604a9660cf449735ba761ae2ab947_16x9.jpg?w=1600",
+      "imageSourceVerified": true,
+      "rightsState": "HOLD",
+      "knowns": "City and Black Promoters Collective announcement corroborated.",
+      "unknowns": "Full programming, ticketing and delivery details UNKNOWN.",
+      "method": "AP report checked against official New Orleans release."
+    },
+    {
+      "candidateId": "BW26-038",
+      "assetId": "AST-20261210-PM009-BW-HOME-ART-005",
+      "title": "Ghana’s Black Queens enter the final play-off draw",
+      "articleUrl": "https://www.ghanafa.org/black-queens-set-to-discover-2027-fifa-womens-world-cup-final-play-off-route-today?amp=1",
+      "imageUrl": "https://cdn.ghanafa.org/2026/12/WhatsApp-Image-2026-12-10-at-9.01.04-AM-1-633x422.jpeg",
+      "imageSourceVerified": true,
+      "rightsState": "HOLD",
+      "knowns": "Official page describes six nations and three qualification places.",
+      "unknowns": "Draw route/result UNKNOWN at verification.",
+      "method": "Use official pre-draw notice; no completed result inferred."
+    },
+    {
+      "candidateId": "BW26-039",
+      "assetId": "AST-20261210-PM009-BW-HOME-ART-006",
+      "title": "Children of Blood and Bone premieres in Lagos",
+      "articleUrl": "https://www.blackfilm.com/read/children-of-blood-and-bone-world-premiere-lagos-nigeria/",
+      "imageUrl": "https://www.blackfilm.com/read/wp-content/uploads/2026/12/LB__8833_amB6iytb_20261208110332_rgb-scaled.jpg",
+      "imageSourceVerified": true,
+      "rightsState": "HOLD",
+      "knowns": "BlackFilm reports Dec. 8 Lagos National Theatre premiere.",
+      "unknowns": "Image rights and final release-rollout details UNKNOWN.",
+      "method": "Attribute event report; rights hold on Getty/Paramount image."
+    }
+  ]
+}
