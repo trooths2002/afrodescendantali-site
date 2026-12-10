@@ -39,7 +39,7 @@
   },
   "sources": [
     {
-      "sourceId": "SRC-20261210-BW26-011-ECA",
+      "assetId": "AST-20261210-PM009-BW26-011-ECA-001",
       "publisher": "United Nations Economic Commission for Africa",
       "url": "https://www.uneca.org/stories/eca-reviews-results-achieved-2026-and-sets-priorities-greater-impact-2027",
       "observedAt": "2026-12-10",
@@ -47,7 +47,7 @@
       "limits": "Institutional performance-review statement; the release does not provide a full country list, trade values or a harmonized denominator."
     },
     {
-      "sourceId": "SRC-20261210-BW26-011-DTIC",
+      "assetId": "AST-20261210-PM009-BW26-011-DTIC-001",
       "publisher": "South Africa Department of Trade, Industry and Competition",
       "url": "https://www.tralac.org/documents/resources/by-country/south-africa/8207-briefing-to-the-portfolio-committee-on-trade-industry-and-competition-dtic-status-of-international-trade-negotiations-and-trade-relations-17-november-2026/file.html#page=9",
       "observedAt": "2026-12-10",
@@ -57,29 +57,34 @@
   ],
   "claims": [
     {
-      "claimId": "CLM-20261210-BW26-011-001",
+      "claimNumber": 1,
+      "supportAssetIds": [
+        "AST-20261210-PM009-BW26-011-ECA-001"
+      ],
       "text": "ECA reported that nearly 25 African countries are now exporting under AfCFTA.",
-      "support": [
-        "SRC-20261210-BW26-011-ECA"
-      ],
       "wording": "source-attributed"
     },
     {
-      "claimId": "CLM-20261210-BW26-011-002",
+      "claimNumber": 2,
+      "supportAssetIds": [
+        "AST-20261210-PM009-BW26-011-DTIC-001"
+      ],
       "text": "The South African dtic briefing records 25 countries that had gazetted tariff schedules or begun preferential AfCFTA trade.",
-      "support": [
-        "SRC-20261210-BW26-011-DTIC"
-      ],
       "wording": "source-attributed"
     },
     {
-      "claimId": "CLM-20261210-BW26-011-003",
-      "text": "The sources use related but non-identical definitions; the draft does not claim a universal exact count of trade volume.",
-      "support": [
-        "SRC-20261210-BW26-011-ECA",
-        "SRC-20261210-BW26-011-DTIC"
+      "claimNumber": 3,
+      "supportAssetIds": [
+        "AST-20261210-PM009-BW26-011-ECA-001",
+        "AST-20261210-PM009-BW26-011-DTIC-001"
       ],
+      "text": "The sources use related but non-identical definitions; the draft does not claim a universal exact count of trade volume.",
       "wording": "editorial-limitation"
     }
+  ],
+  "assetId": "AST-20261210-PM009-BW26-011-PREVIEW-001",
+  "sourceAssetIds": [
+    "AST-20261210-PM009-BW26-011-ECA-001",
+    "AST-20261210-PM009-BW26-011-DTIC-001"
   ]
 }
