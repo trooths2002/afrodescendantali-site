@@ -15,3 +15,11 @@
 
 /services/specialist-intelligence-automation/service.json
   Link: <https://www.afrodescendantali.com/services/specialist-intelligence-automation>; rel="describedby"
+
+/* Protected review branch only */
+/* No public preview should be indexed or cached. */
+/*
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, max-age=0
+*/
