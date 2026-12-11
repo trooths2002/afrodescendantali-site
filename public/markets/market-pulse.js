@@ -15,13 +15,20 @@
     timeStyle: "short"
   }).format(new Date());
 
-  async function fetchJson(url) {
-    const response = await fetch(url, {
-      headers: { Accept: "application/json" },
-      cache: "no-store"
-    });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    return response.json();
+  async function fetchJson(url, timeoutMs = 7000) {
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const response = await fetch(url, {
+        headers: { Accept: "application/json" },
+        cache: "no-store",
+        signal: controller.signal
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    } finally {
+      window.clearTimeout(timeout);
+    }
   }
 
   async function fetchIndicator(indicator) {
@@ -145,6 +152,9 @@
     try {
       const data = await fetchJson(DATA_URL);
       let mode = "Snapshot fallback";
+      renderMeta(mode, data);
+      renderMarkets(data, mode);
+      renderCommodities(data.commoditySnapshot);
       try {
         const [gdp, inflation] = await Promise.all([
           fetchIndicator(data.worldBank.indicators.gdpGrowth),
