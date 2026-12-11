@@ -1,0 +1,107 @@
+{
+  "schema": "black-world-market-pulse-open-data-v1",
+  "retrieved": "2026-12-11",
+  "marketSnapshotYear": "2025",
+  "worldBank": {
+    "indicatorBase": "https://api.worldbank.org/v2",
+    "datasetUrl": "https://data.worldbank.org/",
+    "licenseUrl": "https://datacatalog.worldbank.org/public-licenses",
+    "license": "CC BY 4.0 subject to dataset-specific terms",
+    "indicators": {
+      "gdpGrowth": "NY.GDP.MKTP.KD.ZG",
+      "inflation": "FP.CPI.TOTL.ZG"
+    }
+  },
+  "markets": [
+    {
+      "code": "ZAF",
+      "name": "South Africa",
+      "exchange": "JSE",
+      "region": "Southern Africa",
+      "gdpGrowth": 1.11,
+      "inflation": 3.21
+    },
+    {
+      "code": "NGA",
+      "name": "Nigeria",
+      "exchange": "NGX",
+      "region": "West Africa",
+      "gdpGrowth": 4.01,
+      "inflation": 23.01
+    },
+    {
+      "code": "GHA",
+      "name": "Ghana",
+      "exchange": "GSE",
+      "region": "West Africa",
+      "gdpGrowth": 5.95,
+      "inflation": 14.2
+    },
+    {
+      "code": "KEN",
+      "name": "Kenya",
+      "exchange": "NSE",
+      "region": "East Africa",
+      "gdpGrowth": 4.63,
+      "inflation": 4.07
+    },
+    {
+      "code": "JAM",
+      "name": "Jamaica",
+      "exchange": "JSE",
+      "region": "Caribbean",
+      "gdpGrowth": 0.08,
+      "inflation": 4
+    }
+  ],
+  "commoditySnapshot": {
+    "asOf": "November 2026",
+    "releaseDate": "2026-12-02",
+    "sourceUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+    "datasetUrl": "https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections",
+    "licenseUrl": "https://datacatalog.worldbank.org/public-licenses",
+    "license": "CC BY 4.0 dataset listing; verify release-specific terms before reuse",
+    "items": [
+      {
+        "id": "cocoa",
+        "name": "Cocoa",
+        "unit": "$/kg",
+        "value": 5.34,
+        "previous": 5.75,
+        "context": "West Africa exposure · global reference"
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "$/toz",
+        "value": 3821,
+        "previous": 4105,
+        "context": "Precious-metals context · global reference"
+      },
+      {
+        "id": "brent",
+        "name": "Crude oil · Brent",
+        "unit": "$/bbl",
+        "value": 95.3,
+        "previous": 125,
+        "context": "Energy context · global reference"
+      },
+      {
+        "id": "arabica",
+        "name": "Coffee · Arabica",
+        "unit": "$/kg",
+        "value": 7.05,
+        "previous": 7.4,
+        "context": "East Africa / Caribbean exposure · global reference"
+      },
+      {
+        "id": "coal-sa",
+        "name": "Coal · South Africa",
+        "unit": "$/mt",
+        "value": 100.8,
+        "previous": 100,
+        "context": "South Africa export context · global reference"
+      }
+    ]
+  }
+}
