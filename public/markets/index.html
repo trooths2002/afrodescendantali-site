@@ -6,9 +6,10 @@
   <title>Market Pulse — Black World Market Intelligence | Afrodescendant Ali</title>
   <meta name="description" content="Market Pulse is an editorial Black World market-intelligence preview using annual open-data context and official exchange links.">
   <meta name="robots" content="noindex,nofollow,noarchive">
-  <meta name="preview-status" content="branch-only; research-only; quotes-off; sem-hold">
+  <meta name="preview-status" content="branch-only; open-data-refresh; exchange-links-only; quotes-off; sem-hold">
   <link rel="stylesheet" href="/news-design-preview/news-design.css?v=20261122-markets-railcollapse">
-  <link rel="stylesheet" href="/markets/market-pulse.css?v=20261211-open-data-preview">
+  <link rel="stylesheet" href="/markets/market-pulse.css?v=20261211-open-data-layer">
+  <script src="/markets/market-pulse.js?v=20261211-open-data-layer" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -51,10 +52,10 @@
       <div class="page-width developing-inner">
         <span class="developing-dot" aria-hidden="true"></span>
         <strong>Research preview</strong>
-        <span>Open-data context is on · displayed quotes are off</span>
+        <span>Open-data refresh is on · displayed quotes are off</span>
         <span class="developing-divider" aria-hidden="true">|</span>
         <a href="#pilot">View the quote pilot gate</a>
-        <span class="developing-time">11 Dec 2026</span>
+        <span class="developing-time" id="data-refresh-label">Open-data snapshot loading…</span>
       </div>
     </section>
 
@@ -68,7 +69,7 @@
         <span class="pulse-badge">Branch-only preview</span>
         <div>
           <h2>Context before quotes.</h2>
-          <p>Annual World Development Indicators create the first editorial layer. Official exchange pages provide the second. A displayed quote lane stays closed until one NGX, GSE or NSE pilot has written display-rights evidence.</p>
+          <p>Open World Bank indicators refresh the first editorial layer. A dated commodity snapshot adds market context. Official exchange pages provide the second; quote values remain outside this public build.</p>
         </div>
       </aside>
     </section>
@@ -76,8 +77,8 @@
     <section class="page-width pulse-meta" aria-label="Preview facts">
       <div class="pulse-meta-card">
         <span>Data snapshot</span>
-        <strong>09 Dec 2026</strong>
-        <small>World Bank provider read; latest indicator observations available for 2025.</small>
+        <strong id="data-snapshot-date">World Bank · 2025</strong>
+        <small id="data-snapshot-note">Open-data indicator values refresh when the page loads; latest observations are labelled.</small>
       </div>
       <div class="pulse-meta-card">
         <span>Coverage sample</span>
@@ -86,8 +87,8 @@
       </div>
       <div class="pulse-meta-card">
         <span>Rights boundary</span>
-        <strong>Quotes off</strong>
-        <small>No exchange endpoint, credential, ticker value, cache or derived quote is used by this preview.</small>
+        <strong>Exchange links only</strong>
+        <small>No exchange quote endpoint, credential, ticker value, cache or derived quote is used by this preview.</small>
       </div>
     </section>
 
@@ -95,9 +96,9 @@
       <div class="pulse-section-heading">
         <div>
           <p class="eyebrow">Open-data context lane</p>
-          <h2 id="context-title">A readable signal, not an investable index</h2>
+          <h2 id="context-title">An open-data signal, not an investable index</h2>
         </div>
-        <p>The score is a documented editorial calculation from annual GDP growth and inflation. It helps readers compare the sample’s macro context; it does not represent exchange performance, a forecast or investment advice.</p>
+        <p>The score is recalculated from the latest available World Bank GDP-growth and inflation observations. It helps readers compare macro context; it does not represent exchange performance, a forecast or investment advice.</p>
       </div>
 
       <div class="pulse-grid">
@@ -107,7 +108,7 @@
               <h3 id="score-title">Market context signal</h3>
               <p>Annual indicators · as of 2025 · population-standardized sample</p>
             </div>
-            <span class="pulse-panel-label">Open data · CC BY 4.0</span>
+            <span class="pulse-panel-label" id="data-source-badge">Open API · CC BY 4.0</span>
           </div>
           <div class="pulse-score-grid">
             <article class="pulse-score-card" data-market="ZAF" data-rights-mode="open_cc_by" data-signal="negative">
@@ -176,10 +177,62 @@
           <p><code>0.6 × z(GDP growth) − 0.4 × z(inflation)</code>, using the five-market sample’s population mean and standard deviation. Positive values indicate stronger relative context within this sample only.</p>
         </div>
         <ul>
-          <li>GDP mean: 3.159% · population SD: 2.208</li>
-          <li>Inflation mean: 9.699% · population SD: 7.795</li>
+          <li>GDP mean: <span id="gdp-mean">3.159%</span> · population SD: <span id="gdp-sd">2.208</span></li>
+          <li>Inflation mean: <span id="inflation-mean">9.699%</span> · population SD: <span id="inflation-sd">7.795</span></li>
           <li><a href="https://data.worldbank.org/summary-terms-of-use" target="_blank" rel="noopener noreferrer">World Bank terms</a> · CC BY 4.0 attribution</li>
         </ul>
+      </div>
+    </section>
+
+
+    <section class="page-width pulse-section" id="commodities" aria-labelledby="commodities-title">
+      <div class="pulse-section-heading">
+        <div>
+          <p class="eyebrow">Commodity context lane</p>
+          <h2 id="commodities-title">The materials behind the story</h2>
+        </div>
+        <p>These are monthly World Bank reference prices, not live futures or exchange quotes. They help readers connect Black World economies to the commodities shaping trade, revenue and household pressure.</p>
+      </div>
+      <div class="commodity-grid" data-commodity-grid>
+        <article class="commodity-card" data-commodity="cocoa">
+          <p class="commodity-kicker">Monthly open-data snapshot</p>
+          <h3>Cocoa</h3>
+          <strong class="commodity-value">$/kg 5.34</strong>
+          <span class="commodity-change negative">−7.1% vs Oct 2026</span>
+          <p class="commodity-context">West Africa exposure · global reference</p>
+        </article>
+        <article class="commodity-card" data-commodity="gold">
+          <p class="commodity-kicker">Monthly open-data snapshot</p>
+          <h3>Gold</h3>
+          <strong class="commodity-value">$/toz 3,821</strong>
+          <span class="commodity-change negative">−6.9% vs Oct 2026</span>
+          <p class="commodity-context">Precious-metals context · global reference</p>
+        </article>
+        <article class="commodity-card" data-commodity="brent">
+          <p class="commodity-kicker">Monthly open-data snapshot</p>
+          <h3>Crude oil · Brent</h3>
+          <strong class="commodity-value">$/bbl 95.30</strong>
+          <span class="commodity-change negative">−23.8% vs Oct 2026</span>
+          <p class="commodity-context">Energy context · global reference</p>
+        </article>
+        <article class="commodity-card" data-commodity="arabica">
+          <p class="commodity-kicker">Monthly open-data snapshot</p>
+          <h3>Coffee · Arabica</h3>
+          <strong class="commodity-value">$/kg 7.05</strong>
+          <span class="commodity-change negative">−4.7% vs Oct 2026</span>
+          <p class="commodity-context">East Africa / Caribbean exposure · global reference</p>
+        </article>
+        <article class="commodity-card" data-commodity="coal-sa">
+          <p class="commodity-kicker">Monthly open-data snapshot</p>
+          <h3>Coal · South Africa</h3>
+          <strong class="commodity-value">$/mt 100.80</strong>
+          <span class="commodity-change positive">+0.8% vs Oct 2026</span>
+          <p class="commodity-context">South Africa export context · global reference</p>
+        </article>
+      </div>
+      <div class="commodity-source-line">
+        <span>As of <strong data-commodity-as-of>November 2026</strong> · <span data-commodity-release>Release 2026-12-02</span></span>
+        <span><a data-commodity-source href="https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf" target="_blank" rel="noopener noreferrer">World Bank Pink Sheet</a> · <a data-commodity-license href="https://datacatalog.worldbank.org/public-licenses" target="_blank" rel="noopener noreferrer">CC BY 4.0 dataset terms</a></span>
       </div>
     </section>
 
@@ -241,38 +294,38 @@
       <div class="pulse-section-heading">
         <div>
           <p class="eyebrow">Authorized quote lane</p>
-          <h2 id="pilot-title">Choose one display pilot</h2>
+          <h2 id="pilot-title">Displayed quotes remain closed</h2>
         </div>
-        <p>The dashboard can move from context to displayed quotes only after one candidate has a written display-rights confirmation. Until then, the buttons below are source and research links, not live integrations.</p>
+        <p>This build does not connect to exchange quote endpoints. Readers can open official exchange pages, while the dashboard remains populated by reusable open data and editorial calculations.</p>
       </div>
       <div class="pilot-grid">
         <article class="pilot-card" data-pilot-candidate="NGX" data-rights-state="unconfirmed">
           <span class="pilot-tag">Candidate A · West Africa</span>
           <h3>NGX</h3>
-          <p>Potential first pilot for a single authorized display card. The official API/data portal and product terms must be tied to a rights receipt before wiring.</p>
+          <p>Future option for a single authorized display card. The official API/data portal and product terms must be tied to a rights receipt before wiring.</p>
           <div class="pilot-gate"><span>Adapter status</span><strong>Not connected</strong></div>
           <p><a class="section-link" href="https://marketdataapiv3.ngxgroup.com/portal/getstarted/index" target="_blank" rel="noopener noreferrer">Review NGX data products ↗</a></p>
         </article>
         <article class="pilot-card" data-pilot-candidate="GSE" data-rights-state="unconfirmed">
           <span class="pilot-tag">Candidate B · West Africa</span>
           <h3>GSE</h3>
-          <p>Potential first pilot for a single official display card. Confirm the chosen entitlement, attribution and redistribution boundary before any endpoint is used.</p>
+          <p>Future option for a single official display card. Confirm the chosen entitlement, attribution and redistribution boundary before any endpoint is used.</p>
           <div class="pilot-gate"><span>Adapter status</span><strong>Not connected</strong></div>
           <p><a class="section-link" href="https://gse.com.gh/data-services/" target="_blank" rel="noopener noreferrer">Review GSE data services ↗</a></p>
         </article>
         <article class="pilot-card" data-pilot-candidate="NSE" data-rights-state="unconfirmed">
           <span class="pilot-tag">Candidate C · East Africa</span>
           <h3>NSE Kenya</h3>
-          <p>Potential first pilot for a single delayed or end-of-day display card, subject to written rights evidence and a defined update cadence.</p>
+          <p>Future option for a single delayed or end-of-day display card, subject to written rights evidence and a defined update cadence.</p>
           <div class="pilot-gate"><span>Adapter status</span><strong>Not connected</strong></div>
           <p><a class="section-link" href="https://www.nse.co.ke/dataservices/" target="_blank" rel="noopener noreferrer">Review NSE data services ↗</a></p>
         </article>
       </div>
       <div class="pulse-disclosure">
-        <p><strong>Boundary for this preview:</strong> no feed, credentials, quote endpoint, market-data cache, external redistribution, production deployment, publication or indexability change is active. SEM is explicitly <strong>HOLD</strong>. The next governed step is to obtain and record one rights-confirmed NGX, GSE or NSE display pilot before wiring.</p>
+        <p><strong>Boundary for this open-data build:</strong> the macro cards refresh from the World Bank API when reachable; commodity cards use the latest dated World Bank monthly snapshot; exchange cards remain official-link-only. No feed, credentials, quote endpoint, market-data cache, external quote redistribution, production deployment, publication or indexability change is active. SEM is explicitly <strong>HOLD</strong>.</p>
       </div>
       <div class="pulse-footer-line">
-        <span>EXE-20261211-PM009-BW26-MARKETS-OPEN-DATA-PREVIEW-001</span>
+        <span>EXE-20261211-PM009-BW26-MARKETS-OPEN-DATA-LAYER-IMPLEMENTATION-001</span>
         <span>Preview branch · noindex · quotes off</span>
       </div>
     </section>
