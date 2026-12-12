@@ -118,7 +118,7 @@
 #context .pulse-section-heading h2{max-width:760px;margin:10px 0 0;font-size:clamp(44px,5.25vw,74px);line-height:.9;letter-spacing:-.065em;text-wrap:balance}
 #context .pulse-section-heading p{max-width:none;margin:0;padding:18px 20px 17px;border-left:3px solid var(--red);background:#efe7dc;color:#4d4a45;font:13px/1.45 var(--serif)}
 #context .pulse-section-heading p:before{content:"Reading key";display:block;margin-bottom:9px;color:var(--red);font:800 9px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
-#context .pulse-section-heading p:after{content:"ILLUSTRATIVE DATA — NOT LIVE";display:block;margin-top:15px;padding-top:11px;border-top:1px solid #d7cdbf;color:var(--ink);font:800 9px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+#context .pulse-section-heading p:after{content:"ANNUAL OPEN DATA";display:block;margin-top:15px;padding-top:11px;border-top:1px solid #d7cdbf;color:var(--ink);font:800 9px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase}
 #context .pulse-grid{grid-template-columns:minmax(0,1.68fr) minmax(285px,.72fr);gap:12px}
 #context .pulse-panel{background:#fbf8f2}
 #context .pulse-panel-head{padding:21px 21px 17px}
@@ -145,7 +145,7 @@
 #context .pulse-footnote a{color:var(--red);text-underline-offset:2px}
 #context .pulse-panel-dark{border-color:var(--ink-soft);background:var(--ink-soft);color:#f7f1e9}
 #context .pulse-panel-dark .pulse-panel-head{border-color:#465057}
-#context .pulse-panel-dark .pulse-panel-head:after{content:"NO FEED ACTIVATION";color:#f0c77b}
+#context .pulse-panel-dark .pulse-panel-head:after{content:"QUOTES OFF";color:#f0c77b}
 #context .pulse-panel-dark .pulse-panel-label{color:#f0c77b}
 #context .pulse-panel-dark .pulse-panel-head h3{font-size:27px}
 #context .lane-list{padding:3px 20px 12px}
