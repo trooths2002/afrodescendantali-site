@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Market Pulse — Black World Market Intelligence | Afrodescendant Ali</title>
-  <meta name="description" content="Market Pulse is an editorial Black World market-intelligence preview using annual open-data context and official exchange links.">
+  <meta name="description" content="Market Pulse is an editorial Black World market-intelligence dashboard using annual open-data context, commodity references and official exchange links.">
   <meta name="robots" content="noindex,nofollow,noarchive">
-  <meta name="preview-status" content="branch-only; open-data-refresh; exchange-links-only; quotes-off; sem-hold">
+  <meta name="preview-status" content="customer-preview; open-data-refresh; exchange-links-only; quotes-off; sem-hold; noindex">
   <link rel="stylesheet" href="/news-design-preview/news-design.css?v=20261122-markets-railcollapse">
   <link rel="stylesheet" href="/markets/market-pulse.css?v=20261211-open-data-layer">
   <script src="/markets/market-pulse.js?v=20261211-open-data-layer" defer></script>
@@ -48,13 +48,13 @@
   </header>
 
   <main id="main" class="market-pulse-page">
-    <section class="developing-bar" aria-label="Preview status">
+    <section class="developing-bar" aria-label="Market data status">
       <div class="page-width developing-inner">
         <span class="developing-dot" aria-hidden="true"></span>
-        <strong>Research preview</strong>
-        <span>Open-data refresh is on · displayed quotes are off</span>
+        <strong>Market Pulse</strong>
+        <span>Open-data context · exchange links only</span>
         <span class="developing-divider" aria-hidden="true">|</span>
-        <a href="#pilot">View the quote pilot gate</a>
+        <a href="#method">View the data method</a>
         <span class="developing-time" id="data-refresh-label">Open-data snapshot loading…</span>
       </div>
     </section>
@@ -66,15 +66,15 @@
         <p class="pulse-deck">A calm, source-led view of market context across Black World economies — designed to explain what is moving in the system before it ever pretends to be a trading terminal.</p>
       </div>
       <aside class="pulse-status-box" aria-label="Dashboard status">
-        <span class="pulse-badge">Branch-only preview</span>
+        <span class="pulse-badge">Editorial market monitor</span>
         <div>
           <h2>Context before quotes.</h2>
-          <p>Open World Bank indicators refresh the first editorial layer. A dated commodity snapshot adds market context. Official exchange pages provide the second; quote values remain outside this public build.</p>
+          <p>World Bank indicators refresh the first editorial layer on page load. Dated commodity references add context. Official exchange pages provide the market doors; exchange quote values are intentionally not displayed.</p>
         </div>
       </aside>
     </section>
 
-    <section class="page-width pulse-meta" aria-label="Preview facts">
+    <section class="page-width pulse-meta" aria-label="Market facts">
       <div class="pulse-meta-card">
         <span>Data snapshot</span>
         <strong id="data-snapshot-date">World Bank · 2025</strong>
@@ -88,14 +88,14 @@
       <div class="pulse-meta-card">
         <span>Rights boundary</span>
         <strong>Exchange links only</strong>
-        <small>No exchange quote endpoint, credential, ticker value, cache or derived quote is used by this preview.</small>
+        <small>Exchange quote values are intentionally not displayed; official market pages remain one click away.</small>
       </div>
     </section>
 
     <section class="page-width pulse-section" id="context" aria-labelledby="context-title">
       <div class="pulse-section-heading">
         <div>
-          <p class="eyebrow">Open-data context lane</p>
+          <p class="eyebrow">Market context</p>
           <h2 id="context-title">An open-data signal, not an investable index</h2>
         </div>
         <p>The score is recalculated from the latest available World Bank GDP-growth and inflation observations. It helps readers compare macro context; it does not represent exchange performance, a forecast or investment advice.</p>
@@ -158,15 +158,15 @@
         <aside class="pulse-panel pulse-panel-dark" aria-labelledby="lanes-title">
           <div class="pulse-panel-head">
             <div>
-              <h3 id="lanes-title">Three-lane build</h3>
-              <p>Each lane has a different evidence and rights boundary.</p>
+              <h3 id="lanes-title">Data architecture</h3>
+              <p>Three connected views shape the dashboard.</p>
             </div>
-            <span class="pulse-panel-label">No feed activation</span>
+            <span class="pulse-panel-label">Quotes off</span>
           </div>
           <ol class="lane-list">
-            <li><span class="lane-number">01</span><div><strong>Open-data context</strong><p>Annual indicators with attribution and a reproducible editorial calculation.</p><span class="lane-state">Preview ready</span></div></li>
+            <li><span class="lane-number">01</span><div><strong>Open-data context</strong><p>Annual indicators with attribution and a reproducible editorial calculation.</p><span class="lane-state">Available</span></div></li>
             <li><span class="lane-number">02</span><div><strong>Official-source links</strong><p>Click through to exchange pages; no scraping, mirroring, caching or republishing.</p><span class="lane-state">Preview ready</span></div></li>
-            <li><span class="lane-number">03</span><div><strong>Displayed quotes</strong><p>One pilot only after an exchange/provider display-rights receipt is recorded.</p><span class="lane-state">Gated</span></div></li>
+            <li><span class="lane-number">03</span><div><strong>Displayed quotes</strong><p>One pilot only after an exchange/provider display-rights receipt is recorded.</p><span class="lane-state">Not connected</span></div></li>
           </ol>
         </aside>
       </div>
@@ -188,7 +188,7 @@
     <section class="page-width pulse-section" id="commodities" aria-labelledby="commodities-title">
       <div class="pulse-section-heading">
         <div>
-          <p class="eyebrow">Commodity context lane</p>
+          <p class="eyebrow">Commodity context</p>
           <h2 id="commodities-title">The materials behind the story</h2>
         </div>
         <p>These are monthly World Bank reference prices, not live futures or exchange quotes. They help readers connect Black World economies to the commodities shaping trade, revenue and household pressure.</p>
@@ -239,7 +239,7 @@
     <section class="page-width pulse-section" id="exchanges" aria-labelledby="exchanges-title">
       <div class="pulse-section-heading">
         <div>
-          <p class="eyebrow">Official-source lane</p>
+          <p class="eyebrow">Official sources</p>
           <h2 id="exchanges-title">Exchange doors, not data mirrors</h2>
         </div>
         <p>These cards take the reader to official exchange pages. They are discovery links only; public access does not imply permission to redistribute the underlying market data.</p>
@@ -293,10 +293,10 @@
     <section class="page-width pulse-section" id="pilot" aria-labelledby="pilot-title">
       <div class="pulse-section-heading">
         <div>
-          <p class="eyebrow">Authorized quote lane</p>
-          <h2 id="pilot-title">Displayed quotes remain closed</h2>
+          <p class="eyebrow">Quote connection</p>
+          <h2 id="pilot-title">Displayed quotes are not connected</h2>
         </div>
-        <p>This build does not connect to exchange quote endpoints. Readers can open official exchange pages, while the dashboard remains populated by reusable open data and editorial calculations.</p>
+        <p>This dashboard uses open data and official exchange links. A quote display can be added only after a display-rights receipt and defined update cadence are recorded.</p>
       </div>
       <div class="pilot-grid">
         <article class="pilot-card" data-pilot-candidate="NGX" data-rights-state="unconfirmed">
@@ -322,11 +322,11 @@
         </article>
       </div>
       <div class="pulse-disclosure">
-        <p><strong>Boundary for this open-data build:</strong> the macro cards refresh from the World Bank API when reachable; commodity cards use the latest dated World Bank monthly snapshot; exchange cards remain official-link-only. No feed, credentials, quote endpoint, market-data cache, external quote redistribution, production deployment, publication or indexability change is active. SEM is explicitly <strong>HOLD</strong>.</p>
+        <p><strong>Data boundary:</strong> market context refreshes from World Bank open data when reachable; commodity cards use a dated monthly reference snapshot; official exchange pages remain click-through links. This page does not display exchange quotes or investment advice. SEM remains explicitly <strong>HOLD</strong>.</p>
       </div>
       <div class="pulse-footer-line">
-        <span>EXE-20261211-PM009-BW26-MARKETS-OPEN-DATA-LAYER-IMPLEMENTATION-001</span>
-        <span>Preview branch · noindex · quotes off</span>
+        <span>Open-data market context · official exchange links</span>
+        <span>Customer preview · quotes off</span>
       </div>
     </section>
   </main>
@@ -337,7 +337,7 @@
       <div><p class="eyebrow eyebrow-light">Explore</p><a href="/">Latest</a><a href="/analysis/">Analysis</a><a href="/coverage/">Coverage</a><a href="/markets/">Market Pulse</a></div>
       <div><p class="eyebrow eyebrow-light">Method</p><a href="#method">Data method</a><a href="#exchanges">Official sources</a><a href="#pilot">Pilot gate</a></div>
     </div>
-    <div class="page-width footer-bottom"><span>Market Pulse · open-data context preview</span><span>Branch-only · 11 Dec 2026</span></div>
+    <div class="page-width footer-bottom"><span>Market Pulse · Black World market intelligence</span><span>Customer preview · 12 Dec 2026</span></div>
   </footer>
 </body>
 </html>
