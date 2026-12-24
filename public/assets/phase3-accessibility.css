@@ -1,0 +1,12 @@
+/* Phase 3: accessible navigation, keyboard focus and intrinsic image safety. */
+.phase3-skip{position:fixed;z-index:10000;top:8px;left:12px;transform:translateY(-180%);padding:12px 16px;background:#fffaf1;color:#182122;font:700 15px/1.4 Arial,sans-serif;border:2px solid #842b24}
+.phase3-skip:focus{transform:translateY(0)}
+:where(a,button,input,select,textarea,summary):focus-visible{outline:3px solid #b56f23;outline-offset:3px}
+:where(img[width][height]){max-width:100%;height:auto}
+:where(main[id]){scroll-margin-top:75px}
+.p3-byline{font:600 14px/1.5 Arial,sans-serif;color:#54524e;margin:10px 0 20px}
+.p3-byline a{text-decoration:underline;text-underline-offset:3px}
+.story .section h2{font-size:1.25rem;letter-spacing:normal;line-height:1.25;margin:0 0 8px}
+.story .hero img{object-fit:contain;height:auto;max-height:700px}
+.p2-image img{object-fit:contain}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
