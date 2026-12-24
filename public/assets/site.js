@@ -44,6 +44,11 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             });
         });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && window.innerWidth < 768 && toggle.getAttribute('aria-expanded') === 'true') {
+                setOpen(false); toggle.focus();
+            }
+        });
         window.addEventListener('resize', syncForViewport);
         syncForViewport();
     }
