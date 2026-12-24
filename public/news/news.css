@@ -61,3 +61,4 @@ footer { padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--m
   .side { position: static; }
 }
 
+.phase2-related{padding:28px 0 34px;border-top:1px solid var(--line);margin-top:30px}.phase2-related h2{font-size:clamp(1.6rem,3vw,2.25rem);margin:0 0 12px}.phase2-related a{text-underline-offset:3px}.phase2-related li{margin:7px 0}
