@@ -1,0 +1,12 @@
+/* Dec31 Signal batch: preserve full editorial and archive images. */
+.aa-dec31-visual{background:#e8dece;overflow:hidden}
+.aa-dec31-visual img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important}
+.hero.aa-dec31-hero img{width:100%;height:auto;max-height:620px;object-fit:contain!important;object-position:center;background:#e8dece}
+.aa-dec31-hero figcaption{overflow-wrap:anywhere}
+.aa-dec31-credit{font:600 12px/1.45 system-ui,sans-serif;color:#66513d;margin:4px 0 10px}
+.aa-dec31-preview{background:#5e3818;color:#fff7e3;padding:10px 16px;text-align:center;font:700 13px/1.45 system-ui,sans-serif}
+.aa-dec31-section-note{font:600 13px/1.5 system-ui,sans-serif;color:#65523c;margin:0 0 16px}
+.aa-dec31-source-list{padding-left:20px;margin:0}.aa-dec31-source-list li{padding:5px 0;overflow-wrap:anywhere}
+.aa-dec31-article .section h2{font-size:clamp(1.25rem,2.2vw,1.65rem);letter-spacing:-.015em;line-height:1.2}
+.aa-dec31-article .section p+p{margin-top:1em}
+.aa-dec31-article .side-box a{overflow-wrap:anywhere}
