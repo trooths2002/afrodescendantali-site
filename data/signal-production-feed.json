@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "project": "PM-009 — AfrodescendantAli.com",
   "executionId": "EXE-20261126-005-ADN-NEWS-RELEASE-PREP",
   "decisionId": "DEC-20261126-005-ADN-NEWS-IMAGE-RECON",
@@ -8,11 +8,186 @@
   "activation": "PRODUCTION_RSS_ENABLED",
   "automaticPublication": false,
   "externalFeedDiscovery": "REVIEW_ONLY",
-  "generatedAt": "2026-11-26T16:45:00+03:00",
+  "generatedAt": "2026-12-31T12:40:29+03:00",
   "siteUrl": "https://www.afrodescendantali.com/",
   "feedUrl": "https://www.afrodescendantali.com/rss.xml",
-  "approval": "Owner authorization received in the current turn for production publication of the three-story reconciled set; feed automation remains review-only and automatic external publication remains disabled.",
+  "approval": "Owner approved all seven AA-SIGNAL-20261231-7 stories on 31 Dec 2026; exact final evidence and image-rights recheck passed, licensed archive alternative used for Jack Rocha. Existing ten approved feed items preserved.",
   "items": [
+    {
+      "id": "BW-NEWS-20261231-01",
+      "slug": "mauritius-salary-compensation-2027",
+      "lane": "indian-ocean-global",
+      "laneLabel": "Indian Ocean",
+      "format": "NEWS_BRIEF",
+      "title": "Mauritius prepares a monthly wage adjustment for January",
+      "description": "Mauritius plans a Rs 1,000 monthly salary adjustment from January 1, with public-sector implementation now listed in a finance ministry circular. Actual pay remains to be verified.",
+      "path": "/news/mauritius-salary-compensation-2027.html",
+      "canonicalPath": "/news/mauritius-salary-compensation-2027",
+      "publishedAt": "2026-12-31T12:40:29+03:00",
+      "sourceLabels": [
+        "Cabinet decision, 18 Dec 2026, p. 1",
+        "Ministry of Finance circular index",
+        "Radio One, 31 Dec 2026 (circular report)"
+      ],
+      "sourceRefs": [
+        "https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2018%20December%202026.pdf#page=1",
+        "https://mof.govmu.org/Pages/circulars/Circulars-2026.aspx",
+        "https://radio1.mu/compensation-salariale-2027-le-montant-et-les-beneficiaires-precises-par-une-circulaire-du-secretaire-financier/"
+      ],
+      "visualAssetId": "AA-DEC31-mauritius-wage.webp",
+      "rightsState": "cleared_original",
+      "imageStatus": "IMAGE_READY",
+      "altText": "Editorial data graphic: Rs 1,000 monthly adjustment from January 1, 2027; Cabinet estimates 469,600 workers affected and Rs 6.4 billion annual cost.",
+      "status": "APPROVED_FOR_PUBLISH"
+    },
+    {
+      "id": "BW-NEWS-20261225-01",
+      "slug": "catherine-pollard-un-caretaker",
+      "lane": "caribbean",
+      "laneLabel": "Black Caribbean",
+      "format": "NEWS_BRIEF",
+      "title": "Guyana’s Catherine Pollard appointed UN caretaker Secretary-General",
+      "description": "The General Assembly selected Guyanese diplomat Catherine Pollard for a temporary term from January 1 through February 28, 2027, while the permanent leadership selection continues.",
+      "path": "/news/catherine-pollard-un-caretaker.html",
+      "canonicalPath": "/news/catherine-pollard-un-caretaker",
+      "publishedAt": "2026-12-31T12:40:29+03:00",
+      "sourceLabels": [
+        "UN Caribbean, Dec 23 appointment",
+        "UN General Assembly transcript",
+        "Official Secretary-General selection record"
+      ],
+      "sourceRefs": [
+        "https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general",
+        "https://transcripts.un.org/en/ga/81/55",
+        "https://www.un.org/en/node/237591"
+      ],
+      "visualAssetId": "AA-DEC31-pollard-2025.jpg",
+      "rightsState": "CC_BY_4_0_archive",
+      "imageStatus": "IMAGE_READY",
+      "altText": "Catherine Pollard smiling in front of a pale blue backdrop in 2025.",
+      "status": "APPROVED_FOR_PUBLISH"
+    },
+    {
+      "id": "BW-NEWS-20261230-01",
+      "slug": "miami-overtown-african-diaspora-museum",
+      "lane": "black-america",
+      "laneLabel": "Black America",
+      "format": "NEWS_BRIEF",
+      "title": "Miami’s Overtown diaspora museum plan moves forward",
+      "description": "A Miami-Dade vote authorized a conditional $1,000 property conveyance for Miami MoCAAD’s proposed cultural campus. A recorded deed, building progress and an opening remain to be confirmed.",
+      "path": "/news/miami-overtown-african-diaspora-museum.html",
+      "canonicalPath": "/news/miami-overtown-african-diaspora-museum",
+      "publishedAt": "2026-12-31T12:40:29+03:00",
+      "sourceLabels": [
+        "Miami-Dade legislative record, R-1028-26",
+        "Miami MoCAAD, Dec 1 program"
+      ],
+      "sourceRefs": [
+        "https://www.miamidade.gov/Apps/BOCC/GovAction/legislativeitem/262133",
+        "https://www.miamimocaad.org/event/miami-mocaad-soul-basel-2026"
+      ],
+      "visualAssetId": "AA-DEC31-miami-mocaad.webp",
+      "rightsState": "cleared_original",
+      "imageStatus": "IMAGE_READY",
+      "altText": "Editorial data graphic: 13 county parcels, $1,000 nominal authorized conveyance; deed, construction and opening remain unverified.",
+      "status": "APPROVED_FOR_PUBLISH"
+    },
+    {
+      "id": "BW-NEWS-20261225-03",
+      "slug": "brazil-jack-rocha-racial-equality-ministry",
+      "lane": "afro-latin-america",
+      "laneLabel": "Afro-Latin America",
+      "format": "NEWS_BRIEF",
+      "title": "Brazil names Jack Rocha as its next racial equality minister",
+      "description": "President Lula announced federal deputy Jack Rocha as the intended successor to Rachel Barros; the official announcement does not establish a completed transfer of office.",
+      "path": "/news/brazil-jack-rocha-racial-equality-ministry.html",
+      "canonicalPath": "/news/brazil-jack-rocha-racial-equality-ministry",
+      "publishedAt": "2026-12-31T12:40:29+03:00",
+      "sourceLabels": [
+        "Ministry of Racial Equality, Dec 23 announcement",
+        "Ministry, Dec 24 report summary"
+      ],
+      "sourceRefs": [
+        "https://www.gov.br/igualdaderacial/pt-br/assuntos/noticias/presidente-lula-anuncia-jack-rocha-como-nova-ministra-da-igualdade-racial",
+        "https://www.gov.br/igualdaderacial/pt-br/assuntos/noticias/mir-apresenta-acoes-e-resultados-das-politicas-de-igualdade-racial-entre-2023-e-2026"
+      ],
+      "visualAssetId": "AA-DEC31-rocha-archive-2023.jpg",
+      "rightsState": "CC_BY_3_0_verified_archive",
+      "imageStatus": "IMAGE_READY",
+      "altText": "Federal deputy Jack Rocha smiling in a red jacket at a Chamber of Deputies event in March 2023.",
+      "status": "APPROVED_FOR_PUBLISH"
+    },
+    {
+      "id": "BW-NEWS-20261225-02",
+      "slug": "au-mineral-data-platform-accra",
+      "lane": "africa",
+      "laneLabel": "Sub-Saharan Africa",
+      "format": "NEWS_BRIEF",
+      "title": "African Union advances mineral data platform after Accra workshop",
+      "description": "The African Minerals Development Centre's platform aims to improve mineral information and regional industrial planning; the Accra workshop is not proof of a completed platform or new industrial capacity.",
+      "path": "/news/au-mineral-data-platform-accra.html",
+      "canonicalPath": "/news/au-mineral-data-platform-accra",
+      "publishedAt": "2026-12-31T12:40:29+03:00",
+      "sourceLabels": [
+        "African Union press release, Dec 23"
+      ],
+      "sourceRefs": [
+        "https://www.au.int/en/pressreleases/20261223/au-advances-continental-digital-platform-unlock-africas-mineral-wealth"
+      ],
+      "visualAssetId": "AA-DEC31-au-mineral-data.webp",
+      "rightsState": "cleared_original",
+      "imageStatus": "IMAGE_READY",
+      "altText": "Original editorial diagram connecting mineral intelligence, harmonized data and industrial planning. Workshop dates 18–21 December, Accra.",
+      "status": "APPROVED_FOR_PUBLISH"
+    },
+    {
+      "id": "BW-NEWS-20261226-01",
+      "slug": "senegal-world-bank-safety-net-2026",
+      "lane": "africa",
+      "laneLabel": "Sub-Saharan Africa",
+      "format": "NEWS_BRIEF",
+      "title": "Senegal’s World Bank support links household protection and economic inclusion",
+      "description": "Two separate financing components of US$400 million in budget support and US$90 million in additional safety-net financing target economic reform and vulnerable households; approvals are not receipts.",
+      "path": "/news/senegal-world-bank-safety-net-2026.html",
+      "canonicalPath": "/news/senegal-world-bank-safety-net-2026",
+      "publishedAt": "2026-12-31T12:40:29+03:00",
+      "sourceLabels": [
+        "World Bank official release, Dec 22"
+      ],
+      "sourceRefs": [
+        "https://www.worldbank.org/en/news/press-release/2026/12/22/world-bank-group-supports-foundations-for-growth-jobs-social-protection-in-senegal"
+      ],
+      "visualAssetId": "AA-DEC31-senegal-finance.webp",
+      "rightsState": "cleared_original",
+      "imageStatus": "IMAGE_READY",
+      "altText": "Original diagram of separate World Bank financing components: US$400 million budget support and US$90 million additional adaptive safety-net finance.",
+      "status": "APPROVED_FOR_PUBLISH"
+    },
+    {
+      "id": "BW-NEWS-20261227-02",
+      "slug": "caribbean-creative-industries-cdb-grants",
+      "lane": "caribbean",
+      "laneLabel": "Black Caribbean",
+      "format": "NEWS_BRIEF",
+      "title": "Seven Caribbean creative projects receive grant approvals",
+      "description": "The Caribbean Development Bank announced more than US$200,000 for seven selected organizations, after 103 applications from 16 borrowing member countries. Project benefits remain to be measured.",
+      "path": "/news/caribbean-creative-industries-cdb-grants.html",
+      "canonicalPath": "/news/caribbean-creative-industries-cdb-grants",
+      "publishedAt": "2026-12-31T12:40:29+03:00",
+      "sourceLabels": [
+        "Caribbean Development Bank, Dec 21 release",
+        "CDB Cultural and Creative Industries Innovation Fund"
+      ],
+      "sourceRefs": [
+        "https://www.caribank.org/newsroom/news-and-events/cdb-invests-over-us200000-expand-opportunities-caribbean-creative-industries",
+        "https://www.caribank.org/our-work/programmes/cultural-and-creative-industries-innovation-fund"
+      ],
+      "visualAssetId": "AA-DEC31-cdb-creative-grants.webp",
+      "rightsState": "cleared_original",
+      "imageStatus": "IMAGE_READY",
+      "altText": "Original graphic showing more than US$200,000 approved for seven creative projects, 103 applications from 16 countries.",
+      "status": "APPROVED_FOR_PUBLISH"
+    },
     {
       "id": "signal-20261126-haiti-operations-geography",
       "slug": "haiti-operations-geography",
@@ -247,5 +422,24 @@
       "altText": "Schematic Indian Ocean network graphic connecting Mauritius with regional health partners around a forum on HIV, hepatitis and addictions.",
       "status": "APPROVED_FOR_PUBLISH"
     }
+  ],
+  "approvedItemIds": [
+    "BW-NEWS-20261231-01",
+    "BW-NEWS-20261225-01",
+    "BW-NEWS-20261230-01",
+    "BW-NEWS-20261225-03",
+    "BW-NEWS-20261225-02",
+    "BW-NEWS-20261226-01",
+    "BW-NEWS-20261227-02",
+    "signal-20261126-haiti-operations-geography",
+    "signal-20261126-eclac-femicides-2025",
+    "signal-20261126-canary-islands-emergency",
+    "signal-20261122-gambia-decarbonisation-roadmap",
+    "signal-20261122-haiti-q3-human-rights",
+    "signal-20261122-sheriff-287g-elections",
+    "signal-20261122-southern-organizers-political-bench",
+    "signal-20261122-brazil-black-women-violence-income",
+    "signal-20261122-michel-zecler-sentencing",
+    "signal-20261122-mauritius-indian-ocean-health-forum"
   ]
 }

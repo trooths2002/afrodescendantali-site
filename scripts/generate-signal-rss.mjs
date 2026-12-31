@@ -15,8 +15,12 @@ if (manifest.status !== "PUBLISHED" || manifest.activation !== "PRODUCTION_RSS_E
 if (manifest.automaticPublication !== false || manifest.externalFeedDiscovery !== "REVIEW_ONLY") {
   throw new Error("Production feed may contain only approved pages; automatic publication must remain disabled");
 }
-if (!Array.isArray(manifest.items) || manifest.items.length !== 10) {
-  throw new Error("Expected exactly ten approved production feed items");
+const approvedIds = manifest.approvedItemIds;
+if (!Array.isArray(manifest.items) || !Array.isArray(approvedIds) ||
+    manifest.items.length !== approvedIds.length ||
+    new Set(approvedIds).size !== approvedIds.length ||
+    manifest.items.some((item) => item.status !== "APPROVED_FOR_PUBLISH" || !approvedIds.includes(item.id))) {
+  throw new Error("Production feed inventory must exactly match the approved item IDs and statuses");
 }
 
 const escapeXml = (value) => String(value)
@@ -36,8 +40,8 @@ const urls = new Set();
 for (const item of manifest.items) {
   if (!item.id || ids.has(item.id)) throw new Error("Duplicate or missing story ID: " + item.id);
   ids.add(item.id);
-  if (!item.path || urls.has(item.path)) throw new Error("Duplicate or missing story path: " + item.path);
-  urls.add(item.path);
+  if (!item.path || urls.has(item.canonicalPath || item.path)) throw new Error("Duplicate or missing story path: " + item.path);
+  urls.add(item.canonicalPath || item.path);
   const localPath = path.resolve(root, "public", "." + item.path);
   await fs.access(localPath);
   if (!item.title || !item.description || !item.laneLabel) throw new Error("Incomplete feed item: " + item.id);
@@ -45,8 +49,8 @@ for (const item of manifest.items) {
 
 const items = manifest.items.map((item) => `    <item>
       <title>${escapeXml(item.title)}</title>
-      <link>${manifest.siteUrl.replace(/\/$/, "")}${item.path}</link>
-      <guid isPermaLink="true">${manifest.siteUrl.replace(/\/$/, "")}${item.path}</guid>
+      <link>${manifest.siteUrl.replace(/\/$/, "")}${item.canonicalPath || item.path}</link>
+      <guid isPermaLink="true">${manifest.siteUrl.replace(/\/$/, "")}${item.canonicalPath || item.path}</guid>
       <description>${escapeXml(item.description)}</description>
       <pubDate>${rfc822(item.publishedAt)}</pubDate>
       <category>${escapeXml(item.laneLabel)}</category>
